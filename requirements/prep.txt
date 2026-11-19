@@ -1,0 +1,9 @@
+# data preparation - runs locally, no torch
+numpy
+rasterio
+geopandas
+pandas
+shapely
+pyproj
+matplotlib
+tifffile
