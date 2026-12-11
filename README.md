@@ -255,6 +255,9 @@ the inner region of a tile are counted.
 **Diameter** is the area-equivalent diameter of the outline, measured on the
 exposed upper surface of the boulder.
 
+## My project report:
+https://up-rs-esp.github.io/PaulSchrepel_Internship/
+
 ## Pretrained weights and software
 
 Both Cellpose models are initialised from the ImageGrains 2.0 release, Cellpose
